@@ -2,14 +2,27 @@ import SwiftUI
 import Playgrounds
 
 struct ContentView: View {
+@Environment(SessionStore.self) private var session
+
     var body: some View {
-        Text("Hello, world!")
-            .padding()
+        Group {
+            if session.isAuthenticated {
+                HomeView()
+            } else {
+                AuthFlowView()
+            }
+        }
+        .animation(.easeInOut(duration: 0.2), value: session.isAuthenticated)
     }
 }
 
-#Preview {
-    ContentView()
+#Preview("Belum login"){
+    ContentView().environment(SessionStore.preview())
+}
+
+
+#Preview("Sudah login") {
+    ContentView().environment(SessionStore.preview(loggedIn: true))
 }
 
 #Playground {

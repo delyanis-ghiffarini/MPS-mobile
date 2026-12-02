@@ -1,0 +1,135 @@
+[
+  {
+    "regionID": "sumatera",
+    "provinceID": "jambi",
+    "wisata": {
+      "name": "Kompleks Candi Muarojambi",
+      "location": "Kabupaten Muaro Jambi, Jambi",
+      "kategori": "Wisata budaya",
+      "description": "Kompleks percandian Buddha di tepi Sungai Batanghari, termasuk yang terluas di Asia Tenggara. Enak dijelajahi dengan sepeda di antara candi, kanal kuno, dan kebun warga."
+    },
+    "kuliner": {
+      "name": "Gulai Tepek Ikan",
+      "daerah": "Jambi",
+      "provinsi": "Jambi",
+      "bahanUtama": "Ikan Gabus",
+      "kepedasan": "Sedang",
+      "diet": "Non-Vegetarian",
+      "description": "Olahan ikan gabus yang dihaluskan lalu dibentuk menjadi lempengan dan dimasak dalam kuah gulai santan khas Jambi."
+    }
+  },
+  {
+    "regionID": "jawa",
+    "provinceID": "jawa-barat",
+    "wisata": {
+      "name": "Situs Megalitik Gunung Padang",
+      "location": "Cianjur, Jawa Barat",
+      "kategori": "Wisata budaya",
+      "description": "Situs punden berundak megalitik di puncak bukit dengan susunan batu kolom. Dicapai lewat ratusan anak tangga, dengan pemandangan perbukitan di sekelilingnya."
+    },
+    "kuliner": {
+      "name": "Sate Maranggi",
+      "daerah": "Purwakarta",
+      "provinsi": "Jawa Barat",
+      "bahanUtama": "Daging Sapi / Kambing",
+      "kepedasan": "Tidak Pedas",
+      "diet": "Non-Vegetarian",
+      "description": "Sate dengan daging yang dimarinasi bumbu khas dan dibakar. Disajikan tanpa saus kacang, hanya dengan sambal oncom atau dabu-dabu."
+    }
+  },
+  {
+    "regionID": "kalimantan",
+    "provinceID": "kalimantan-barat",
+    "wisata": {
+      "name": "Danau Sentarum",
+      "location": "Kapuas Hulu, Kalimantan Barat",
+      "kategori": "Wisata alam",
+      "description": "Lahan basah danau musiman yang menggenang saat hujan dan menyusut saat kemarau. Warganya hidup di rumah lanting dan memanen madu hutan Sentarum."
+    },
+    "kuliner": {
+      "name": "Bubur Pedas",
+      "daerah": "Sambas",
+      "provinsi": "Kalimantan Barat",
+      "bahanUtama": "Beras / Sayuran",
+      "kepedasan": "Pedas",
+      "diet": "Vegan",
+      "description": "Bubur beras dengan beragam sayuran dan rempah-rempah. Hidangan tradisional Melayu Sambas yang biasa disajikan saat acara adat."
+    }
+  },
+  {
+    "regionID": "sulawesi",
+    "provinceID": "sulawesi-tengah",
+    "wisata": {
+      "name": "Kepulauan Togean",
+      "location": "Tojo Una-Una, Sulawesi Tengah",
+      "kategori": "Wisata alam",
+      "description": "Gugusan pulau di Teluk Tomini dengan terumbu karang yang kaya dan komunitas Bajau yang hidup di atas laut."
+    },
+    "kuliner": {
+      "name": "Kaledo",
+      "daerah": "Palu",
+      "provinsi": "Sulawesi Tengah",
+      "bahanUtama": "Kaki Sapi",
+      "kepedasan": "Tidak Pedas",
+      "diet": "Non-Vegetarian",
+      "description": "Sup kaki sapi dalam kuah asam dari asam jawa. Kolagen tinggi dengan rasa asam segar khas kuliner Palu, Sulawesi Tengah."
+    }
+  },
+  {
+    "regionID": "bali-nusa-tenggara",
+    "provinceID": "nusa-tenggara-timur",
+    "wisata": {
+      "name": "Desa Adat Wae Rebo",
+      "location": "Manggarai, Nusa Tenggara Timur",
+      "kategori": "Wisata budaya",
+      "description": "Desa adat di pegunungan dengan rumah kerucut Mbaru Niang. Pengunjung tiba lewat trekking beberapa jam dan menginap bersama warga."
+    },
+    "kuliner": {
+      "name": "Se'i Sapi",
+      "daerah": "Kupang",
+      "provinsi": "Nusa Tenggara Timur",
+      "bahanUtama": "Daging Sapi",
+      "kepedasan": "Tidak Pedas",
+      "diet": "Non-Vegetarian",
+      "description": "Daging sapi yang diasap perlahan menggunakan kayu kusambi hingga kering dan beraroma khas. Protein tradisional masyarakat NTT."
+    }
+  },
+  {
+    "regionID": "maluku",
+    "provinceID": "maluku",
+    "wisata": {
+      "name": "Banda Neira",
+      "location": "Kepulauan Banda, Maluku",
+      "kategori": "Wisata sejarah",
+      "description": "Pulau pala yang dulu diperebutkan bangsa Eropa. Jelajahi Benteng Belgica, rumah-rumah kolonial, dan kebun pala."
+    },
+    "kuliner": {
+      "name": "Kohu-Kohu",
+      "daerah": "Ambon",
+      "provinsi": "Maluku",
+      "bahanUtama": "Ikan Cakalang",
+      "kepedasan": "Tidak Pedas",
+      "diet": "Non-Vegetarian",
+      "description": "Ikan cakalang asap atau rebus yang dicampur dengan kelapa parut, daun kemangi, dan cabai. Salad ikan khas Maluku."
+    }
+  },
+  {
+    "regionID": "papua",
+    "provinceID": "papua",
+    "wisata": {
+      "name": "Danau Sentani",
+      "location": "Jayapura, Papua",
+      "kategori": "Wisata alam & budaya",
+      "description": "Danau luas dengan pulau-pulau kecil dan kampung di tepinya. Kampung Asei dikenal lewat lukisan kulit kayu, dan Festival Danau Sentani digelar rutin."
+    },
+    "kuliner": {
+      "name": "Papeda",
+      "daerah": "Jayapura",
+      "provinsi": "Papua",
+      "bahanUtama": "Sagu",
+      "kepedasan": "Tidak Pedas",
+      "diet": "Vegan",
+      "description": "Bubur sagu kental dan kenyal yang lengket. Disantap bersama kuah kuning ikan tongkol atau kuah sayuran. Makanan pokok Papua."
+    }
+  }
+]

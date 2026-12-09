@@ -1,0 +1,41 @@
+name: RumahNusantara
+options:
+  bundleIdPrefix: id.rumahnusantara
+  deploymentTarget:
+    iOS: "17.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "0.1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    TARGETED_DEVICE_FAMILY: "1"          # iPhone saja
+targets:
+  RumahNusantara:
+    type: application
+    platform: iOS
+    sources:
+      - RumahNusantara
+    info:
+      path: RumahNusantara/Resources/Info.plist
+      properties:
+        CFBundleDisplayName: Rumah Nusantara
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIUserInterfaceStyle: Light
+  RumahNusantaraTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - RumahNusantaraTests
+    dependencies:
+      - target: RumahNusantara
+schemes:
+  RumahNusantara:
+    build:
+      targets:
+        RumahNusantara: all
+    test:
+      targets:
+        - RumahNusantaraTests

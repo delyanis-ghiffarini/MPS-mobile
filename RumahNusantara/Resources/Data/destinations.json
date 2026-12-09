@@ -1,0 +1,233 @@
+[
+  {
+    "id": "candi-muarojambi",
+    "regionID": "sumatera",
+    "provinceID": "jambi",
+    "name": "Kompleks Candi Muarojambi",
+    "location": "Kabupaten Muaro Jambi, Jambi",
+    "kategori": "Wisata budaya",
+    "tags": [
+      {
+        "label": "Situs Buddha",
+        "tone": "sage"
+      },
+      {
+        "label": "Tepi Sungai",
+        "tone": "sky"
+      }
+    ],
+    "summary": "Kompleks percandian Buddha di tepi Sungai Batanghari, termasuk yang terluas di Asia Tenggara.",
+    "about": "Kompleks percandian Buddha di tepi Sungai Batanghari, termasuk yang terluas di Asia Tenggara. Enak dijelajahi dengan sepeda di antara candi, kanal kuno, dan kebun warga.",
+    "lore": null,
+    "elevation": null,
+    "coordinate": {
+      "lat": -1.47,
+      "lon": 103.07
+    },
+    "essentials": {},
+    "symbol": "building.columns",
+    "nearby": []
+  },
+  {
+    "id": "gunung-padang",
+    "regionID": "jawa",
+    "provinceID": "jawa-barat",
+    "name": "Situs Megalitik Gunung Padang",
+    "location": "Cianjur, Jawa Barat",
+    "kategori": "Wisata budaya",
+    "tags": [
+      {
+        "label": "Megalitik",
+        "tone": "lavender"
+      },
+      {
+        "label": "Pendakian Ringan",
+        "tone": "sage"
+      }
+    ],
+    "summary": "Situs punden berundak megalitik di puncak bukit dengan susunan batu kolom.",
+    "about": "Situs punden berundak megalitik di puncak bukit dengan susunan batu kolom. Dicapai lewat ratusan anak tangga, dengan pemandangan perbukitan di sekelilingnya.",
+    "lore": null,
+    "elevation": null,
+    "coordinate": {
+      "lat": -6.993,
+      "lon": 107.056
+    },
+    "essentials": {},
+    "symbol": "mountain.2",
+    "nearby": []
+  },
+  {
+    "id": "danau-sentarum",
+    "regionID": "kalimantan",
+    "provinceID": "kalimantan-barat",
+    "name": "Danau Sentarum",
+    "location": "Kapuas Hulu, Kalimantan Barat",
+    "kategori": "Wisata alam",
+    "tags": [
+      {
+        "label": "Lahan Basah",
+        "tone": "sky"
+      },
+      {
+        "label": "Rumah Lanting",
+        "tone": "peach"
+      }
+    ],
+    "summary": "Lahan basah danau musiman yang menggenang saat hujan dan menyusut saat kemarau.",
+    "about": "Lahan basah danau musiman yang menggenang saat hujan dan menyusut saat kemarau. Warganya hidup di rumah lanting dan memanen madu hutan Sentarum.",
+    "lore": null,
+    "elevation": null,
+    "coordinate": {
+      "lat": 0.8,
+      "lon": 112.1
+    },
+    "essentials": {},
+    "symbol": "leaf",
+    "nearby": []
+  },
+  {
+    "id": "kepulauan-togean",
+    "regionID": "sulawesi",
+    "provinceID": "sulawesi-tengah",
+    "name": "Kepulauan Togean",
+    "location": "Tojo Una-Una, Sulawesi Tengah",
+    "kategori": "Wisata alam",
+    "tags": [
+      {
+        "label": "Terumbu Karang",
+        "tone": "sky"
+      },
+      {
+        "label": "Komunitas Bajau",
+        "tone": "peach"
+      }
+    ],
+    "summary": "Gugusan pulau di Teluk Tomini dengan terumbu karang yang kaya dan komunitas Bajau yang hidup di atas laut.",
+    "about": "Gugusan pulau di Teluk Tomini dengan terumbu karang yang kaya dan komunitas Bajau yang hidup di atas laut.",
+    "lore": null,
+    "elevation": null,
+    "coordinate": {
+      "lat": -0.4,
+      "lon": 121.9
+    },
+    "essentials": {},
+    "symbol": "water.waves",
+    "nearby": []
+  },
+  {
+    "id": "pura-ulun-danu-beratan",
+    "regionID": "bali-nusa-tenggara",
+    "provinceID": "bali",
+    "name": "Pura Ulun Danu Beratan",
+    "location": "Danau Beratan, Candikuning, Baturiti, Tabanan, Bali",
+    "kategori": "Wisata budaya",
+    "tags": [
+      {
+        "label": "Cagar Budaya",
+        "tone": "sage"
+      },
+      {
+        "label": "Danau Suci",
+        "tone": "sky"
+      }
+    ],
+    "summary": "Pura air bertingkat meru yang tampak mengapung di Danau Beratan saat air tinggi.",
+    "about": "Dibangun pada 1633 pada masa Raja Mengwi, pura air ini dipersembahkan kepada Dewi Danu, dewi sungai dan danau. Berdiri di dataran tinggi dalam kaldera vulkanik Bedugul, menara meru bertingkatnya tampak mengapung di atas danau yang tenang saat air naik.",
+    "lore": "Danau ini menjadi sumber air tawar bagi jaringan irigasi subak Bali yang sudah berusia ratusan tahun.",
+    "elevation": "±1.200 m",
+    "coordinate": {
+      "lat": -8.275,
+      "lon": 115.167
+    },
+    "essentials": {
+      "hours": {
+        "primary": "07:00 – 19:00 WITA",
+        "secondary": "Buka setiap hari"
+      },
+      "fee": {
+        "primary": "Rp 40.000",
+        "secondary": "Rp 75.000 (mancanegara)"
+      },
+      "idealVisit": {
+        "primary": "Mei – September",
+        "secondary": "Kabut pagi (06:30)"
+      },
+      "access": {
+        "primary": "1,5 jam dari Ubud",
+        "secondary": "Jalan dataran tinggi yang indah"
+      }
+    },
+    "symbol": "building.columns",
+    "nearby": [
+      {
+        "name": "Terasering Jatiluwih",
+        "subtitle": "Warisan subak yang hidup",
+        "distanceKm": 12
+      },
+      {
+        "name": "Air Terjun Gitgit",
+        "subtitle": "Air terjun sejuk pegunungan",
+        "distanceKm": 18
+      }
+    ]
+  },
+  {
+    "id": "banda-neira",
+    "regionID": "maluku",
+    "provinceID": "maluku",
+    "name": "Banda Neira",
+    "location": "Kepulauan Banda, Maluku",
+    "kategori": "Wisata sejarah",
+    "tags": [
+      {
+        "label": "Pulau Pala",
+        "tone": "peach"
+      },
+      {
+        "label": "Benteng",
+        "tone": "lavender"
+      }
+    ],
+    "summary": "Pulau pala yang dulu diperebutkan bangsa Eropa.",
+    "about": "Pulau pala yang dulu diperebutkan bangsa Eropa. Jelajahi Benteng Belgica, rumah-rumah kolonial, dan kebun pala.",
+    "lore": null,
+    "elevation": null,
+    "coordinate": {
+      "lat": -4.524,
+      "lon": 129.9
+    },
+    "essentials": {},
+    "symbol": "leaf",
+    "nearby": []
+  },
+  {
+    "id": "danau-sentani",
+    "regionID": "papua",
+    "provinceID": "papua",
+    "name": "Danau Sentani",
+    "location": "Jayapura, Papua",
+    "kategori": "Wisata alam & budaya",
+    "tags": [
+      {
+        "label": "Danau",
+        "tone": "sky"
+      },
+      {
+        "label": "Kulit Kayu",
+        "tone": "peach"
+      }
+    ],
+    "summary": "Danau luas dengan pulau-pulau kecil dan kampung di tepinya.",
+    "about": "Danau luas dengan pulau-pulau kecil dan kampung di tepinya. Kampung Asei dikenal lewat lukisan kulit kayu, dan Festival Danau Sentani digelar rutin.",
+    "lore": null,
+    "elevation": null,
+    "coordinate": {
+      "lat": -2.6,
+      "lon": 140.5
+    },
+    "essentials": {},
+    "symbol": "drop",
+    "nearby": []
+  }
+]

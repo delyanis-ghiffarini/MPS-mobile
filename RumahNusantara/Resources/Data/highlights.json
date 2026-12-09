@@ -1,0 +1,93 @@
+[
+  {
+    "regionID": "sumatera",
+    "destinationID": "candi-muarojambi",
+    "kuliner": {
+      "name": "Gulai Tepek Ikan",
+      "daerah": "Jambi",
+      "provinsi": "Jambi",
+      "bahanUtama": "Ikan Gabus",
+      "kepedasan": "Sedang",
+      "diet": "Non-Vegetarian",
+      "description": "Olahan ikan gabus yang dihaluskan lalu dibentuk menjadi lempengan dan dimasak dalam kuah gulai santan khas Jambi."
+    }
+  },
+  {
+    "regionID": "jawa",
+    "destinationID": "gunung-padang",
+    "kuliner": {
+      "name": "Sate Maranggi",
+      "daerah": "Purwakarta",
+      "provinsi": "Jawa Barat",
+      "bahanUtama": "Daging Sapi / Kambing",
+      "kepedasan": "Tidak Pedas",
+      "diet": "Non-Vegetarian",
+      "description": "Sate dengan daging yang dimarinasi bumbu khas dan dibakar. Disajikan tanpa saus kacang, hanya dengan sambal oncom atau dabu-dabu."
+    }
+  },
+  {
+    "regionID": "kalimantan",
+    "destinationID": "danau-sentarum",
+    "kuliner": {
+      "name": "Bubur Pedas",
+      "daerah": "Sambas",
+      "provinsi": "Kalimantan Barat",
+      "bahanUtama": "Beras / Sayuran",
+      "kepedasan": "Pedas",
+      "diet": "Vegan",
+      "description": "Bubur beras dengan beragam sayuran dan rempah-rempah. Hidangan tradisional Melayu Sambas yang biasa disajikan saat acara adat."
+    }
+  },
+  {
+    "regionID": "sulawesi",
+    "destinationID": "kepulauan-togean",
+    "kuliner": {
+      "name": "Kaledo",
+      "daerah": "Palu",
+      "provinsi": "Sulawesi Tengah",
+      "bahanUtama": "Kaki Sapi",
+      "kepedasan": "Tidak Pedas",
+      "diet": "Non-Vegetarian",
+      "description": "Sup kaki sapi dalam kuah asam dari asam jawa. Kolagen tinggi dengan rasa asam segar khas kuliner Palu, Sulawesi Tengah."
+    }
+  },
+  {
+    "regionID": "bali-nusa-tenggara",
+    "destinationID": "pura-ulun-danu-beratan",
+    "kuliner": {
+      "name": "Betutu",
+      "daerah": "Gianyar",
+      "provinsi": "Bali",
+      "bahanUtama": "Ayam / Bebek",
+      "kepedasan": "Pedas",
+      "diet": "Non-Vegetarian",
+      "description": "Ayam atau bebek diisi bumbu base genep lalu dibungkus dan dipanggang perlahan dalam sekam padi berjam-jam."
+    }
+  },
+  {
+    "regionID": "maluku",
+    "destinationID": "banda-neira",
+    "kuliner": {
+      "name": "Kohu-Kohu",
+      "daerah": "Ambon",
+      "provinsi": "Maluku",
+      "bahanUtama": "Ikan Cakalang",
+      "kepedasan": "Tidak Pedas",
+      "diet": "Non-Vegetarian",
+      "description": "Ikan cakalang asap atau rebus yang dicampur dengan kelapa parut, daun kemangi, dan cabai. Salad ikan khas Maluku."
+    }
+  },
+  {
+    "regionID": "papua",
+    "destinationID": "danau-sentani",
+    "kuliner": {
+      "name": "Papeda",
+      "daerah": "Jayapura",
+      "provinsi": "Papua",
+      "bahanUtama": "Sagu",
+      "kepedasan": "Tidak Pedas",
+      "diet": "Vegan",
+      "description": "Bubur sagu kental dan kenyal yang lengket. Disantap bersama kuah kuning ikan tongkol atau kuah sayuran. Makanan pokok Papua."
+    }
+  }
+]

@@ -1,0 +1,42 @@
+name: iOS CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate Xcode project
+        run: xcodegen generate
+
+      - name: Build & test (iOS Simulator)
+        run: |
+          set -o pipefail
+          xcodebuild test \
+            -project RumahNusantara.xcodeproj \
+            -scheme RumahNusantara \
+            -destination 'platform=iOS Simulator,name=iPhone 16' \
+            CODE_SIGNING_ALLOWED=NO \
+            | tee build.log | tail -n 120
+
+      - name: Upload generated .xcodeproj (untuk dibuka teman yang punya Mac)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: RumahNusantara-xcodeproj
+          path: RumahNusantara.xcodeproj
+
+      - name: Upload build log
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-log
+          path: build.log
